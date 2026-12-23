@@ -4,16 +4,37 @@ data:
   - name:
       en: "Addresses, autonomous systems, and the five registries that hand them out"
       cn: "地址、自治系统，以及发放它们的那五个机构"
+      es: "Direcciones, sistemas autónomos y los cinco registros que los reparten"
+      ja: "アドレス、自律システム、そしてそれらを割り振る5つのレジストリ"
+      de: "Adressen, autonome Systeme und die fünf Registries, die sie vergeben"
+      ko: "주소, 자율 시스템, 그리고 이를 배분하는 다섯 개의 레지스트리"
+      pl: "Adresy, systemy autonomiczne i pięć rejestrów, które je rozdają"
+      pt-br: "Endereços, sistemas autônomos e os cinco registros que os distribuem"
+      pt-pt: "Endereços, sistemas autónomos e os cinco registos que os atribuem"
     qa:
       - id: address-vs-asn
         question:
           en: "What is the difference between an IP address and an ASN?"
           cn: "IP 地址和 ASN 有什么区别？"
+          es: "¿Cuál es la diferencia entre una dirección IP y un ASN?"
+          ja: "IPアドレスとASNは何が違うのですか？"
+          de: "Was ist der Unterschied zwischen einer IP-Adresse und einer ASN?"
+          ko: "IP 주소와 ASN의 차이는 무엇입니까?"
+          pl: "Czym różni się adres IP od numeru ASN?"
+          pt-br: "Qual é a diferença entre um endereço IP e um ASN?"
+          pt-pt: "Qual é a diferença entre um endereço IP e um ASN?"
         answer:
           en: >
             An address says where to deliver a packet; an ASN says which network announces the route to it. Routers do not carry addresses in their tables — they carry "to AS13335, via this neighbour". Every IP prefix belongs to exactly one ASN. The practical consequence: address space can be bought, transferred and resold, while an ASN cannot, because it is an identifier rather than a resource.
           cn: >
             地址说明包该送到哪里；ASN 说明是哪个网络在广播通往那里的路由。路由器的表里装的不是地址，而是"到 AS13335，经由这个邻居"。每一个 IP 前缀都恰好属于一个 ASN。实际后果是：地址空间可以买卖、转让、转售，而 ASN 不行 —— 因为它是标识符而不是资源。
+          es: "Una dirección indica dónde entregar un paquete; un ASN indica qué red anuncia la ruta hacia él. Los routers no llevan direcciones en sus tablas: llevan «hacia AS13335, a través de este vecino». Cada prefijo IP pertenece exactamente a un ASN. La consecuencia práctica: el espacio de direcciones se puede comprar, transferir y revender, mientras que un ASN no, porque es un identificador y no un recurso."
+          ja: "アドレスはパケットの届け先を示し、ASNはその宛先への経路をどのネットワークが広告しているかを示します。ルーターがテーブルに持っているのはアドレスそのものではなく、「AS13335宛ては、このネイバー経由」という情報です。すべてのIPプレフィックスは、ちょうど1つのASNに属します。そこから実務上の違いが生まれます。アドレス空間は売買、移転、再販ができますが、ASNはできません。ASNは資源ではなく識別子だからです。"
+          de: "Eine Adresse sagt, wohin ein Paket zugestellt werden soll; eine ASN sagt, welches Netz die Route dorthin ankündigt. Router führen keine Adressen in ihren Tabellen, sondern Einträge der Art „nach AS13335, über diesen Nachbarn“. Jeder IP-Präfix gehört zu genau einer ASN. Die praktische Folge: Adressraum lässt sich kaufen, übertragen und weiterverkaufen, eine ASN dagegen nicht, denn sie ist eine Kennung und keine Ressource."
+          ko: "주소는 패킷을 어디로 전달할지를 나타내고, ASN은 어느 네트워크가 그 주소로 가는 경로를 광고하는지를 나타냅니다. 라우터는 테이블에 개별 주소를 담지 않고 \"이 이웃을 거쳐 AS13335로\"라는 정보를 담습니다. 모든 IP 프리픽스는 정확히 하나의 ASN에 속합니다. 여기서 비롯되는 실질적인 차이는, 주소 공간은 매매하고 이전하고 재판매할 수 있지만 ASN은 그럴 수 없다는 점입니다. ASN은 자원이 아니라 식별자이기 때문입니다."
+          pl: "Adres mówi, dokąd dostarczyć pakiet, a ASN mówi, która sieć ogłasza trasę do tego miejsca. Routery nie trzymają w swoich tablicach adresów, tylko wpisy typu „do AS13335, przez tego sąsiada”. Każdy prefiks IP należy do dokładnie jednego ASN. Praktyczna konsekwencja: przestrzeń adresową można kupić, przenieść i odsprzedać, a numeru ASN nie, bo to identyfikator, a nie zasób."
+          pt-br: "Um endereço diz onde entregar um pacote; um ASN diz qual rede anuncia a rota até ele. Os roteadores não carregam endereços nas suas tabelas — carregam “para o AS13335, via este vizinho”. Cada prefixo IP pertence a exatamente um ASN. A consequência prática: espaço de endereçamento pode ser comprado, transferido e revendido, enquanto um ASN não, porque é um identificador, e não um recurso."
+          pt-pt: "Um endereço indica para onde entregar um pacote; um ASN indica que rede anuncia a rota até ele. Os routers não transportam endereços nas suas tabelas: transportam «para o AS13335, através deste vizinho». Cada prefixo IP pertence a exatamente um ASN. A consequência prática: o espaço de endereçamento pode ser comprado, transferido e revendido, enquanto um ASN não, porque é um identificador e não um recurso."
         confidence: 10
         reference:
           - docs/1-overview/01-about/en.md
